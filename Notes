@@ -33,3 +33,13 @@ API response usually JSON হয়
 #Method
 JSON.stringify() → Object ➜ JSON (string)
 JSON.parse() → JSON (string) ➜ Object
+
+#how work fetch;
+fetch() হলো JavaScript function যা API বা server থেকে data আনার জন্য use করা হয়।
+fetch(url) → server এ request পাঠায়
+
+.then(response.json()) → JSON string কে object এ convert করে
+
+.then(data => ...) → এখন data use করা যায়
+
+.catch(...) → যদি error আসে handle করে
