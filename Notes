@@ -1,0 +1,35 @@
+#what is api?
+API = Application Programming Interface
+
+মানে, API হলো এমন একটা “মধ্যস্থ” (bridge), যেটা এক সফটওয়্যারকে আরেক সফটওয়্যারের সাথে কথা বলতে সাহায্য করে।
+
+সহজ উদাহরণ 🍔
+
+ধরো তুমি রেস্টুরেন্টে গেলে:
+
+তুমি = Client (তোমার app / browser)
+
+ওয়েটার = API
+
+কিচেন = Server (ডেটা যেখানে আছে)
+
+তুমি ওয়েটারকে বললে: “একটা বার্গার চাই”
+ওয়েটার (API) কিচেনে গিয়ে অর্ডার দিল
+কিচেন বার্গার বানিয়ে ওয়েটারের মাধ্যমে তোমার কাছে পাঠালো
+
+👉 এই পুরো process = API কাজ
+
+#what is  JSON?
+JSON = JavaScript Object Notation
+
+এটা হলো ডাটা আদান-প্রদানের (data exchange) একটা ফরম্যাট।
+মানে, server আর client এর মধ্যে data পাঠানোর জন্য JSON ব্যবহার 
+Why we use JSON?
+Easy to read 👀
+Easy to write ✍️
+JavaScript এ সহজে ব্যবহার করা যায়
+API response usually JSON হয়
+
+#Method
+JSON.stringify() → Object ➜ JSON (string)
+JSON.parse() → JSON (string) ➜ Object
