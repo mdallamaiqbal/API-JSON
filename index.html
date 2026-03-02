@@ -4,11 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>API JSON</title>
+    <style>
+        #post-container{
+            max-width: 1160px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            column-gap:30px;
+            row-gap: 30px;
+        }
+        .post-card{
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow:1px 1px 1px 1px gray ;
+            height: 100%;
+        }
+       .post-card p{
+        text-align: justify;
+       }
+       .title{
+         text-align: center;
+       }
+       @media (max-width:570px) {
+        #post-container{
+            grid-template-columns: repeat(2,1fr);
+        }
+       }
+
+    </style>
 </head>
 <body>
     <h1>API concept</h1>
     <button onclick="loadData()">Load Data</button>
     <button onclick="loadPost()">Load Post</button>
+    <h1 class="title">All Post</h1>
+    <div id="post-container">
+      
+    </div>
     <script src="./script.js"></script>
+    <script src="./post.js"></script>
 </body>
 </html>

@@ -10,16 +10,21 @@ const loadData=()=>{
     fetch('https://jsonplaceholder.typicode.com/todos/1').then((response)=>response.json()).then(data=>console.log(data))
 }
 
-const loadPost=()=>{
-    const url="https://jsonplaceholder.typicode.com/posts"
-    fetch(url).then(res=>res.json())
-              .then(json=>{
-             console.log(json);//optional
-             displayPost(json)})
-}
-
-const displayPost=(posts)=>{
-    posts.forEach(post=>{
-        console.log(post);
-    })//data dekhar jonno forEach use korche
-}
+//const display = (posts) => {
+    /* <==Better version we can use forEach loop  however it is just one line of code==> */
+   // posts.forEach(post => console.log(post));
+    /* <=============for loop we can use================> */
+    //     for(let i=0; i<posts.length; i++){
+    //         console.log(posts[i]);
+    //     }
+    /* <=============for of loop we can use================> */
+    // for(const post of posts){
+    //         console.log(post);
+    //     }
+    /* <=============while loop we can use================> */
+    //     let i=0;
+    //     while(i<posts.length){
+    //         console.log(posts[i]);
+    //         i++
+    //     }
+//}
